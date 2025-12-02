@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Principal</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #7dd3fc, #1e3a8a);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            color: white;
+        }
+
+        .boton {
+            background-color: white;
+            color: #1e3a8a;
+            padding: 12px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .boton:hover {
+            background-color: #c7d2fe;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Bienvenido a mi página</h1>
+    <p>Haz clic en el botón para ir a la segunda página.</p>
+
+    <a href="pagina2.html" class="boton">Ir a página 2</a>
+
+</body>
+</html>
